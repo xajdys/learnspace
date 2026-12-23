@@ -1,0 +1,1 @@
+console.log("Legacy script is executed!");

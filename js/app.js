@@ -1,0 +1,1 @@
+console.log("Modern script is executed!");
